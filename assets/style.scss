@@ -1,0 +1,21 @@
+---
+---
+@import "jekyll-theme-cayman";
+body{background:#fffaef;color:#30251e;font-family:Arial,sans-serif}
+nav,footer.site-footer{max-width:1120px;display:flex;align-items:center;margin:auto;gap:24px;padding:24px 4%;font-size:16px}
+a,nav a,.main-content a{color:#672b20}nav .logo{margin-right:auto;font:bold 24px Georgia}
+.page-header{background:#822d21;color:#fff4d8;padding:48px 16px 70px}
+small{font:700 12px Arial;letter-spacing:2px;text-transform:uppercase}
+.project-name{font:normal clamp(40px,6vw,80px)/1.1 Georgia;letter-spacing:-.04em;margin:12px auto}
+.project-tagline{margin:0 auto;opacity:1;font-size:18px;max-width:680px}
+.main-content{max-width:1120px;padding:0 4% 48px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:-30px}
+.plato img{width:100%;border-radius:50% 50% 6px 6px/22% 22% 6px 6px;display:block;margin-bottom:20px}
+.main-content h2{color:#672b20;font:normal 30px Georgia;margin:.4em 0}
+.plato p{color:#443d35;margin:0;font-size:17px}
+.plato:hover{text-decoration:none}.plato:hover h2{text-decoration:underline}
+article{max-width:710px;margin:36px auto}article img{width:100%;max-width:440px;display:block;margin:auto;border-radius:12px}
+footer.site-footer{border-color:#cdbfa9;justify-content:space-between}
+@media(max-width:740px){.grid{grid-template-columns:1fr;gap:32px}nav{gap:12px;font-size:14px}nav .logo{font-size:18px}.main-content{padding:0 6% 32px}.project-tagline{font-size:16px}}
+
+@media(max-width:540px){nav{flex-wrap:wrap;justify-content:center}nav .logo{width:100%;text-align:center}}

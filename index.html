@@ -1,0 +1,6 @@
+---
+title: Tres sabores del Perú
+label: Catálogo ilustrado · Vol. 01
+intro: Una entrada fría, un plato de fondo y un dulce para compartir.
+---
+<section class="grid">{% for p in site.data.platos %}<a class="plato" href="{{ p.path | relative_url }}"><img src="{{ p.img | relative_url }}" alt="{{ p.alt }}"><small>0{{ forloop.index }} / {{ p.tipo }}</small><h2>{{ p.nombre }} ↗</h2><p>{{ p.texto }}</p></a>{% endfor %}</section>

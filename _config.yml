@@ -1,0 +1,13 @@
+title: actividad21-3A
+baseurl: ""
+url: ""
+include: [".nojekyll"]
+exclude: [vendor/, docs/, Gemfile, Gemfile.lock, README.md, LICENSE, netlify.toml]
+sass:
+  style: compressed
+  sourcemap: never
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

@@ -1,0 +1,18 @@
+- nombre: Causa limeña
+  tipo: Entrada
+  texto: Capas de papa amarilla, palta y pollo coronadas con aceituna.
+  img: /assets/causa.svg
+  alt: Ilustración de causa limeña
+  path: /causa/
+- nombre: Lomo saltado
+  tipo: Plato de fondo
+  texto: Carne, cebolla roja y tomate al wok, con papas y arroz.
+  img: /assets/lomo.svg
+  alt: Ilustración de lomo saltado
+  path: /lomo/
+- nombre: Picarones
+  tipo: Postre
+  texto: Aros de zapallo y camote con miel de chancaca.
+  img: /assets/picarones.svg
+  alt: Ilustración de picarones
+  path: /picarones/
